@@ -240,7 +240,7 @@ Event management tool for tracking wedding guests, RSVPs, and gifts.
 
 <br>
 
-<img src="assets/footer.svg" width="100%" alt="An astronaut waves goodbye while a rocket launches. The message reads: Thanks for visiting my little corner of the internet. Let's build something together." />
+<img src="assets/footer.svg" width="100%" alt="An astronaut waves goodbye while a rocket launches. The message reads: Thanks for stopping by. Let's build something together." />
 
 <br>
 
